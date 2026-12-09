@@ -212,7 +212,9 @@ h1 {
 .whisper-body { flex: 1 1 200px; min-width: 0; }
 
 .whisper-body p { margin: 0 0 10px; }
+.whisper-body p.snug { margin-bottom: 8px; }
 .whisper-body p:last-child { margin: 0; }
+.whisper-body b { font-weight: 800; }
 
 .links {
   display: flex;
@@ -274,6 +276,12 @@ h1 {
 }
 
 .story p { margin: 12px 0; }
+
+.story p.pull {
+  font-weight: 700;
+  border-left: 5px solid var(--teal);
+  padding-left: 12px;
+}
 
 .step {
   display: flex;
